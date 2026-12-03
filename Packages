@@ -1,0 +1,28 @@
+Package: enigma2-plugin-picony-canal+
+Version: 1.0
+Section: extra
+Architecture: all
+MD5Sum: cc3a5cba91a72a085f1086f16defe23b
+Size: 2844752
+Filename: enigma2-plugin-picony-canal+_1.0_all.ipk
+Description: Aktualni picony pro Enigma2
+Maintainer: Ivo GSM
+Priority: optional
+Source: internet
+Homepage: 
+
+
+Package: enigma2-plugin-userbouquet-canal+
+Version: 1.2
+Section: extra
+Architecture: all
+MD5Sum: 096142f92ff08339ce968cc01a544c2d
+Size: 632374
+Filename: enigma2-plugin-userbouquet-canal+_1.2_all.ipk
+Description: Canal+ bouquet for Enigma2 OpenATV
+Maintainer: Ivo GSM
+Priority: optional
+Source: 
+Homepage: 
+
+
