@@ -1,0 +1,14 @@
+Package: enigma2-plugin-settings-canal-plus
+Version: 1.0-r01
+Section: extra
+Architecture: all
+MD5Sum: cbbd7e099e27ed09d590d3c0c57e0cea
+Size: 714986
+Filename: enigma2-plugin-settings-canal-plus_1.0-r01_all.ipk
+Description: Prehled kanalu pro Enigma2
+Maintainer: Ivo GSM
+Priority: optional
+Source: local
+Homepage: 
+
+
