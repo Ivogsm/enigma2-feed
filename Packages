@@ -1,3 +1,17 @@
+Package: enigma2-plugin-extensions-canal-picons
+Version: 1.0
+Section: extra
+Architecture: all
+MD5Sum: aa9bc3ab0f7ff15e576098510a890075
+Size: 2844374
+Filename: enigma2-plugin-extensions-canal-picons_1.0_all.ipk
+Description: Aktualni picony pro Enigma2
+Maintainer: Ivo GSM
+Priority: optional
+Source: internet
+Homepage: 
+
+
 Package: enigma2-plugin-extensions-canal-plus
 Version: 3.3
 Section: extra
@@ -9,20 +23,6 @@ Description: Prehled kanalu pro Enigma2
 Maintainer: Ivo GSM
 Priority: optional
 Source: local
-Homepage: 
-
-
-Package: enigma2-plugin-extensions-canal-plus
-Version: 1.0
-Section: extra
-Architecture: all
-MD5Sum: 81d14910200b8a91a26a3ee1069f49ab
-Size: 2844388
-Filename: enigma2-plugin-extensions-canal-plus_1.0_all.ipk
-Description: Aktualni picony pro Enigma2
-Maintainer: Ivo GSM
-Priority: optional
-Source: internet
 Homepage: 
 
 
