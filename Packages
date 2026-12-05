@@ -40,13 +40,13 @@ Source: local
 Homepage: 
 
 
-Package: enigma2-plugin-ivogithub-softcam-oscam-stable
+Package: enigma2-plugin-weblinks-softcam-oscam-stable
 Version: 3.0
 Section: extra
 Architecture: all
-MD5Sum: 142387421226903896d0c4a17d41de12
-Size: 617672
-Filename: enigma2-plugin-ivogithub-softcam-oscam-stable_3.0_all.ipk
+MD5Sum: 52dc2b3fd977fc8d8dca390e4a7e8d99
+Size: 617666
+Filename: enigma2-plugin-weblinks-softcam-oscam-stable_3.0_all.ipk
 Description: Cista instalace Oscam stable pro SF8008 a VU+ 4K
 Maintainer: Ivo GSM
 Priority: optional
