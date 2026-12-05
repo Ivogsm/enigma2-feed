@@ -1,0 +1,56 @@
+Package: enigma2-plugin-extensions-canal-plus-picons
+Version: 1.0
+Section: extra
+Architecture: all
+MD5Sum: 048d55481da461deffb6e053fc55b4a0
+Size: 2844380
+Filename: enigma2-plugin-extensions-canal-plus-picons_1.0_all.ipk
+Description: Aktualni picony pro Enigma2
+Maintainer: Ivo GSM
+Priority: optional
+Source: internet
+Homepage: 
+
+
+Package: enigma2-plugin-extensions-canal-plus-prehled
+Version: 1.0
+Section: extra
+Architecture: all
+MD5Sum: bbcdc50169a4c7661bd92ba05a05003e
+Size: 632554
+Filename: enigma2-plugin-extensions-canal-plus-prehled_1.0_all.ipk
+Description: Prehled kanalu pro Enigma2
+Maintainer: Ivo GSM
+Priority: optional
+Source: local
+Homepage: 
+
+
+Package: enigma2-plugin-extensions-softcam-oscam-stable
+Version: 2.0
+Section: extra
+Architecture: all
+MD5Sum: 71b09c8fc0984dadefb11a551399981d
+Size: 617670
+Filename: enigma2-plugin-extensions-softcam-oscam-stable_2.0_all.ipk
+Description: Cista instalace Oscam stable pro SF8008 a VU+ 4K
+Maintainer: Ivo GSM
+Priority: optional
+Source: local
+Homepage: 
+
+
+Package: enigma2-plugin-weblinks-softcam-oscam-stable
+Version: 3.0
+Section: extra
+Architecture: all
+MD5Sum: 52dc2b3fd977fc8d8dca390e4a7e8d99
+Size: 617666
+Filename: enigma2-plugin-weblinks-softcam-oscam-stable_3.0_all.ipk
+Description: Cista instalace Oscam stable pro SF8008 a VU+ 4K
+Maintainer: Ivo GSM
+Priority: optional
+Source: local
+Homepage: 
+
+
